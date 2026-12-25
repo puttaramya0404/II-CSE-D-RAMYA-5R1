@@ -8,4 +8,6 @@
 ![output](images1/op2.4.png)
 
 ## 3.UNIX grep command
+![output](images1/op2.5.png)
+![output](images1/op2.6.png)
 
