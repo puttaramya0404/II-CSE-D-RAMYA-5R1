@@ -1,5 +1,0 @@
-UNIX is an operating system.
-UNIX commands are useful.
-C programming is interesting.
-UNIX supports file handling.
-Operating Systems Lab is interesting.
